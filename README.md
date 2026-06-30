@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+http://linkedin.com/in/gustavo-souza-de-aguiar-31b13041b/
 <!--
 **Gustavo-Aguiar-0609/Gustavo-Aguiar-0609** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
